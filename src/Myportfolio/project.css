@@ -1,0 +1,545 @@
+.navbar{
+    height: 11vh;
+    /* width: 100%; */
+    border: 2px solid black;
+    background: linear-gradient(white,aqua);
+    animation: navbar 2s ease-in-out 0s 1 ;
+
+    ul{
+       
+        display: flex;
+        height: 40px;
+        width: 40%;
+        /* border: 1px solid red; */
+        margin-left: 800px;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-top: 20px;
+        list-style-type: none;
+        animation: navbar 3s ease-in-out 0s 1 ;
+        /* background: linear-gradient(brown 50% ,yellow 50%); */
+        li{
+            transition: tranform 0.3s ease-in-out;
+        }
+        li:hover{
+            transform: scale(1.1);
+        }
+
+        a{
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.3rem;
+            height: 3vh;
+            border: 1px solid black;
+            /* width: 100%; */
+            background: linear-gradient(red,pink);
+            color: black;
+            border-radius: 10%;
+         
+        }
+      
+    
+        
+          
+       
+    }
+    
+      
+}
+  .navbar ul li a:hover{
+            transform: scale(1.1);
+        }
+        
+@keyframes navbar {
+    from{
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* home css */
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(black,blue,black);
+    animation: home 2s ease-in-out 0s 1 ;
+    opacity: 1;
+    
+    .right{
+    
+    /* border: 1px solid black; */
+    width: 50%;
+    text-align: center;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    
+    color: white;
+    height: 88vh;
+    animation: home1 2s ease-in-out 0s 1 ;
+    opacity: 1;
+    
+    button{
+        height: 35px;
+        width: 25%;
+        margin-left: 200px;
+        background-color: burlywood;
+        border-radius: 20%;
+        border: 5px solid white;
+    }
+    button:hover{
+        transform: scale(1.1);
+        background-color: white;
+        border: 5px solid red;
+
+    }
+    .text{
+        display: grid;
+        gap: 15px;
+        font-size: 1.8rem;
+    }
+    
+    
+}
+.left{
+   
+    /* border: 1px solid black; */
+    width: 50%;
+    height: 88vh;
+    position: relative;
+    .image{
+        height: 400px;
+        width: 50%;
+        border: 2px solid red;
+       margin-top: 100px;
+       border-radius: 50%;
+       background: linear-gradient(orange,rgb(157, 206, 225));
+       animation: home2 2s ease-in-out 0.2s 1 ;
+       opacity: 1;
+       
+    }
+     img{
+             height: 320px;
+             position: absolute;
+             top: 140px;
+             left: 8px;
+             
+             
+             margin-left: 20px;
+             border-radius: 50%;
+             border: 5px solid black;
+             
+             animation: home 2s ease-in-out 0s 1 ;
+             opacity: 1;
+             animation: imgage 2s ease-in-out 1s infinite alternate-reverse ;
+
+        }
+
+}
+
+}
+@keyframes home{
+    from{
+    opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+@keyframes home1{
+    from{
+    opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+@keyframes home2{
+    from{
+    opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+@keyframes imgage{
+    from{
+        transform: translatey(0px);
+    }
+    to{
+        transform: translatey(30px);
+    }
+}
+/* about css */
+.about{
+    height: 88vh;
+    /* border: 1px solid  red; */
+    background: linear-gradient(skyblue,rgb(222, 222, 121));
+    /* width: 100%; */
+    animation: about 3s ease-in-out 0s 1 ;
+    opacity: 1;
+    h1{
+        text-align: center;
+        color: brown;
+    }
+    .main{
+        display: flex;
+        height: 70vh;
+        /* border: 1px solid black; */
+        width: 80%;
+        margin: auto;
+        gap: 20px;
+    }
+    .img{
+        height: 50vh;
+        /* border: 1px solid red; */
+        width: 140vw;
+        margin: auto;
+        img{
+            height: 50vh;
+            margin-left: 120px;
+            border-radius: 40%;
+            box-shadow: 10px 20px 20px black;
+        }
+    }
+    .me{
+         height: 50vh;
+        /* border: 1px solid red; */
+        width: 140vw;
+        margin: auto;
+        p{
+            text-align: center;
+            margin-top: 30px;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+    }
+}
+@keyframes about{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+/* contact css */
+.contact{
+    height: 88vh;
+    /* border: 1px solid  red; */
+    background: linear-gradient(coral,rgb(112, 208, 208));
+    
+    /* width: 100%; */
+    position: relative;
+    animation: contact 3s ease-in-out 0s 1 ;
+    
+    h1{
+        text-align: center;
+        color: brown;
+    }
+    .main{
+        height: 30vh;
+        width: 30%;
+/*         
+        border: 1px solid red; */
+        position: absolute;
+        left: 530px;
+        top: 210px;
+        background-color: black;
+        border-radius: 10%;
+        border: 5px solid white;
+
+        
+    }
+    .main:hover{
+        transform: scale(1.1)
+
+    }
+    .text{
+        height: 8vh;
+        width: 100%;
+        background-color: aqua;
+       border-radius:13%;
+       border-bottom: 5px solid white;
+    }
+    
+    ul{
+        margin-top: 50px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        list-style-type: none;
+        
+    }
+    a {
+        color: white;
+    }
+    a img{
+        height: 50px;
+    }
+    a img:hover{transform: scale(1.1);
+
+    }
+    
+}
+@keyframes contact{
+    from{
+    opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+/* skills part */
+.skills{
+   height: 88vh;
+   border: 1px solid red;
+   background: linear-gradient(white,rgb(91, 91, 227));
+   animation: skills 3s ease-in-out 0s 1 ;
+   h1{
+    text-align: center;
+    
+    
+   }
+   .container{
+    height: 50vh;
+    /* border: 1px solid black; */
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    .card{
+        height: 40vh;
+        width: 21%;
+        border: 5px solid white;
+        margin-top: 40px;
+        background-color: black;
+        color: white;
+        border-radius: 10%;
+        box-shadow: 10px 10px 10px white;
+         transition: all 0.3s ;
+         padding: 10px;
+       
+        img{
+            height: 40px;
+            margin-left: 100px;
+            margin-top: 10px;
+            
+        }
+        .title{
+            text-align: center;
+            margin-top: 10px;
+            color: aqua;
+        }
+        .description{
+            text-align: center;
+            margin-top: 10px;
+            color: rgb(189, 241, 138);
+            
+        }
+    }
+     .card:hover{
+            transform: scale(1.1);
+        }
+   }
+
+}
+@keyframes skills{
+    from{
+    opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+/* project part */
+
+
+.projects{
+    height: 120vh;
+    border: 1px solid red;
+    background: linear-gradient(rgb(226, 132, 132),rgb(130, 130, 244));
+    animation: skills 3s ease-in-out 0s 1 ;
+    h1{
+        text-align: center;
+        color: white;
+    }
+    .container{
+        height: 80vh;
+        width: 80%;
+        /* border: 2px solid black; */
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+        margin: auto;
+        
+        .card{
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            /* height: 40vh;
+            width: 100%; */
+            border: 1px solid black;
+           
+           .image img{
+            height: 250px;
+            width: 100%;
+             object-fit: cover;
+             
+           }
+
+           .buttons{
+            padding: 2vh;
+            display: flex;
+            /* flex-direction: column; */
+            gap: 10px;
+           }
+
+
+        }
+
+    }
+}
+@keyframes skills{
+    from{
+    opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+@media only screen and (max-width:1255px){
+    .navbar{
+        height: 10vh;
+        width: 100%;
+        ul{
+            /* max-width: 500px; */
+            margin-left: 30px;
+            /* border: 1px solid  red; */
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            gap: 16px;
+        }
+    }
+    .home{
+    max-height: 100vh;
+    width: 100%;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    .right{
+        width: 100%;
+        .text{
+            width: 100%;
+            font-size: 1.3rem;
+            /* margin: auto; */
+            height: 20vh;
+            /* border: 1px solid red; */
+            margin-top: 300px;
+        }
+        button{
+            margin: auto;
+            width: 50%;
+             margin-top: 100px;
+        }
+    }
+    .left{
+        margin-top: -800px;
+        .image{
+            width: 370px;
+            height: 300px;
+            visibility: hidden;
+            
+           
+        }
+         img{
+                height: 250px;
+                margin-left: 50px;
+                margin-top: -90px;
+                /* margin: auto; */
+            }
+    }
+}
+.about{
+    height: 100vh;
+    /* border: 1px solid red; */
+   .main{
+    display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* justify-content: center; */
+        .img{
+            img{
+                height: 200px;
+                margin-left: 100px;
+                margin-top: 20px;
+
+            }
+        }
+        .me{
+            height: 400px;
+            width: 100%;
+            /* border: 1px solid red; */
+           p{
+            font-size: 1rem;
+           }
+        }
+   }
+    
+    
+}
+.skills{
+    height: 150vh;
+    .container{
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        
+        .card{
+            height: 150px;
+            width: 350px;
+            margin-top: 20px;
+            .image{
+                img{
+                    height: 30px;
+                }
+               
+            }
+             .title{
+                    font-size: 1rem;
+                }
+                .description{
+                    font-size: 10px;
+                }
+        }
+
+    }
+}
+.contact{
+    .main{
+        margin-left: -470px;
+        width: 300px;
+    }
+}
+
+
+
+
+    
+}
+
+
+
+
+
+
